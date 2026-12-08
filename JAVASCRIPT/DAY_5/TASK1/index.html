@@ -1,0 +1,71 @@
+<script>
+// const arr = [3, 5, 9, 10, 12, 14]
+// arr.forEach((e,i)=>{
+//     if(e % 3 === 0){
+// console.log(e);
+//     }
+
+// }
+// )
+
+
+
+// 2
+
+// const arrobj = [{name:"maya",course:"java",age:18},{name:"siva",course:"html",age:20},{name:"senthil",course:"css",age:19},{name:"vj",course:"js",age:21}]
+
+// const newarr = arrobj.map((a) => {
+//     return a.course
+// });
+
+// console.log(newarr);
+
+
+// const arrobj = [{name:"maya",course:"java",age:18},{name:"siva",course:"html",age:20},{name:"senthil",course:"css",age:19},{name:"vj",course:"js",age:21}]
+
+// const newarr = arrobj.map((a)=>a.course)
+// console.log(newarr);
+
+
+
+
+
+
+
+// const finding = [{name:"html",fee:30000},{name:"css",fee:27000},{name:"node",fee:36000}];
+
+// const newfind = finding.find((a)=> a.fee > 30000);
+// console.log(newfind);
+
+
+// const finding = [{name:"html",fee:30000},{name:"css",fee:27000},{name:"node",fee:36000}];
+// const newfind = finding.find((a)=>{
+//     return a.fee > 30000
+
+// })
+// console.log(newfind);
+
+
+
+
+
+
+// const arrobj = [{name:"react",fee:5000},{name:"js",fee:6000},{name:"html",fee:8000},{name:"css",fee:4000}]
+// const flitering = arrobj.filter((a)=>a.fee < 7000)
+// console.log(flitering);
+
+
+
+
+
+
+const arrobj = [{name:"react",fee:25000},{name:"js",fee:26000},{name:"html",fee:28000},{name:"css",fee:10000},{name:"jss",fee:1000}]
+const total = arrobj.reduce((e,i)=> e + i.fee ,0)
+const avg = total/arrobj.length;
+console.log(total);
+console.log(avg);
+
+
+
+
+</script>

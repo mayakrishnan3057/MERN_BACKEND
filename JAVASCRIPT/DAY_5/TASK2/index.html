@@ -1,0 +1,53 @@
+<script>
+// const objarr = [{name:"html",price:4000},{name:"css",price:5000},{name:"js",price:6000},{name:"react",price:10000}]
+
+// const finding = objarr.find((a)=>a.price >= 5000 && a.price <= 10000);
+// console.log("finding valus:",finding);
+
+
+// const filtering = objarr.filter((a)=>a.price > 5000 && a.price < 10000);
+// console.log("filtering values:",filtering);
+
+
+
+
+// const cart = [
+//     { name: "Keyboard", price: 800, quantity: 2 },
+//     { name: "Mouse", price: 500, quantity: 0 },
+//     { name: "Headset", price: 1200, quantity: 1 }
+// ];
+
+// const quantity = cart.filter((a)=>a.quantity > 0)
+// console.log("product quantity:",quantity);
+
+
+// const newcart = cart.filter((a) => a.quantity > 0).map((a) => ({
+//         name: a.name,
+//         subtotal: a.price * a.quantity
+//     }));
+// console.log(newcart);
+
+
+// const total = newcart.reduce((acc, curr) => acc + curr.subtotal, 0);
+
+// console.log("Final Bill:", total);
+
+
+
+
+const marks = [45, 60, 75];
+console.log(marks);
+
+
+const updatedMarks = marks.map((mark) => mark + 5);
+console.log(updatedMarks);
+
+
+const final = updatedMarks.forEach((a)=>{
+    console.log(a);
+})
+
+
+
+
+</script>

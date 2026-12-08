@@ -1,0 +1,38 @@
+<script>
+// const num = (add)=>{
+//     let a = 0
+
+
+//     const inner = ()=>{
+//       a++
+//     //   console.log(inner);
+      
+
+//     }
+//     return inner
+// }
+// const adding = num()
+// adding()
+
+
+
+const num = () => {
+    let a = 0;
+
+    const inner = () => {
+        a++;
+        console.log(a);
+    };
+
+    return inner;
+};
+
+const adding = num();
+
+adding(); // 101
+adding(); // 102
+adding(); // 103
+adding(); // 104
+adding(); // 105
+
+</script>
