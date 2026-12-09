@@ -1,0 +1,56 @@
+<script>
+//   function greeting(username, callback) {
+//     callback(username);
+// }
+
+// function welcome(name) {
+//     console.log(`Hello ${name}, Welcome to JavaScript!`);
+// }
+
+// greeting("Maya", welcome);
+
+
+
+
+// function counter() {
+//     let count = 0;
+
+//     function increase() {
+//         count++;
+//         console.log(count);
+//     }
+
+//     return increase;
+// }
+
+// const result = counter();
+
+// result();
+// result();
+// result();
+// result();
+// result();
+
+
+
+
+
+function getData() {
+    return new Promise((resolve) => {
+        setTimeout(() => {
+            resolve("Data Received Successfully");
+        }, 3000);
+    });
+}
+
+async function display() {
+    console.log("Loading...");
+
+    await getData();
+
+    console.log("Data Received Successfully");
+    console.log("Process Completed");
+}
+
+display();
+</script>
