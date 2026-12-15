@@ -1,5 +1,6 @@
 import React from 'react'
 import { Link } from 'react-router-dom';
+import logo from '../assets/images/student_logo.jpg'
 
 
 const Navbar = () => {
@@ -8,8 +9,9 @@ const Navbar = () => {
    <header>
       <nav className="bg-black w-full flex items-center justify-between px-6 py-3">
 
-      
+     
         <div>
+        
           <img
             src="/student_logo.jpg"
             alt="Student Logo"
