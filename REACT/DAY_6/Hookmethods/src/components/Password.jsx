@@ -9,15 +9,18 @@ const Password = () => {
     <div>
       <h1>Password</h1>
 
+    
+
       <input
         type={show ? "text" : "password"}
         placeholder="Enter Password"
       />
 
-      <button onClick={() => setShow(!show)}>
-        {show ? "Hide" : "Show"}
-      </button>
+      <button onClick={() => setShow(!show)}>shoi</button>
 
+
+
+      
     </div>
   )
 }
