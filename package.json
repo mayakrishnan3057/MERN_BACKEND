@@ -1,0 +1,28 @@
+{
+  "name": "coderoom-learning-platform",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "server": "node server/index.js",
+    "dev:all": "concurrently -n API,WEB -c lime,cyan \"node server/index.js\" \"vite\"",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 5185",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "sucrase": "^3.35.1",
+    "vite": "^8.4.5"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}

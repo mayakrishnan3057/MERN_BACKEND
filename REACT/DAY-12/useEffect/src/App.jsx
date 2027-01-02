@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import Counter from './components/Counter'
 import Increment from './components/Increment'
+import Pratices from './components/Pratices'
 const App = () => {
 
   const [timercount, setTimercount] = useState(0)
@@ -39,6 +40,7 @@ const App = () => {
       <div>
         <Counter/>
         <Increment/>
+        <Pratices/>
       </div>
     </>
   )
